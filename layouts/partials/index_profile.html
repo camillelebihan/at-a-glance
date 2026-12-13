@@ -1,0 +1,55 @@
+<div class="home">
+  {{- with site.Params.profileMode }}
+  <section class="home-intro">
+    {{- with .kicker }}
+    <p class="prompt"><span class="prompt-sign">$</span> {{ . }}<span class="cursor" aria-hidden="true"></span></p>
+    {{- end }}
+    {{- if .imageUrl }}
+    <img class="home-photo" draggable="false" src="{{ .imageUrl | absURL }}" alt="{{ .imageTitle | default "Camille Le Bihan" }}"
+      height="{{ .imageHeight | default 120 }}" width="{{ .imageWidth | default 120 }}" />
+    {{- end }}
+    <h1>{{ .title | default site.Title }}</h1>
+    <p class="home-bio">{{ .subtitle | markdownify }}</p>
+    <ul class="home-links">
+      {{- range site.Params.socialIcons }}
+      <li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer me">{{ lower .name }}<span aria-hidden="true">&nbsp;↗</span></a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  <section class="home-section">
+    <h2 class="section-label"><span>01</span> building</h2>
+    <ul class="build-list">
+      {{- range (where site.RegularPages "Section" "projects").ByWeight }}
+      <li>
+        <a class="build-item" href="{{ .Permalink }}">
+          <span class="build-title">{{ .Title }}<span class="arrow" aria-hidden="true">→</span></span>
+          <span class="build-summary">{{ .Summary | plainify | htmlUnescape }}</span>
+          {{- with .Params.tags }}
+          <span class="chips">{{- range first 4 . }}<span class="chip">{{ lower . }}</span>{{- end }}</span>
+          {{- end }}
+        </a>
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+
+  {{- with site.Params.profileMode }}
+  {{- with .stack }}
+  <section class="home-section">
+    <h2 class="section-label"><span>02</span> stack</h2>
+    <p class="chips chips-lg">{{- range . }}<span class="chip">{{ . }}</span>{{- end }}</p>
+  </section>
+  {{- end }}
+
+  <section class="home-section">
+    <h2 class="section-label"><span>03</span> elsewhere</h2>
+    <p class="home-more">
+      {{- with .background }}{{ . }} {{ end -}}
+      <a href="{{ "about/" | absLangURL }}">Full background →</a>
+      <a href="{{ "coursework/" | absLangURL }}">Coursework →</a>
+    </p>
+  </section>
+  {{- end }}
+</div>

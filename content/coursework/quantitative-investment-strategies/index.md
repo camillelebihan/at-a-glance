@@ -1,7 +1,7 @@
 ---
 title: "Quantitative Investment Strategies"
 weight: 1
-tags: ["quant","portfolio construction","ESG","Python"]
+tags: ["Python","quant","portfolio construction","ESG"]
 author: "Camille Le Bihan"
 description: "Course projects from Quantitative Investment Strategies at Rotterdam School of Management."
 summary: "Three projects from the Quantitative Investment Strategies course at Rotterdam School of Management, Erasmus University."

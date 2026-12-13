@@ -1,4 +1,4 @@
 ---
 title: "Coursework"
-description: "Selected course projects and case studies."
+description: "selected course projects and case studies"
 ---
