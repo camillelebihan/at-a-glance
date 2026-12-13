@@ -15,18 +15,18 @@ menu:
         - name: Projects
           url: projects/
           weight: 1
-        - name: Coursework
-          url: coursework/
-          weight: 2
         - name: About
           url: about/
+          weight: 2
+        - name: Coursework
+          url: coursework/
           weight: 3
         - name: Writing
           url: https://substack.com/@camillelebihan
           weight: 4
 
 params:
-    description: "Camille Le Bihan at a glance, finance student, founder of iPREP, and builder of small AI tools. Projects, coursework, and background."
+    description: "Camille Le Bihan at a glance: I build AI tools and products. Founder of iPREP. Projects, stack, and background."
     author: Camille Le Bihan
     DateFormat: January 2006
     defaultTheme: light
@@ -52,20 +52,20 @@ params:
     profileMode:
           enabled: true
           title: Camille Le Bihan
-          subtitle: "I study corporate finance at ESSCA (Paris) and I'm on a gap year working in investor relations at Sowefund, an equity crowdfunding platform. I founded iPREP, an AI career-coaching platform, and I build small AI tools on the side. I'm heading toward venture capital — and I want to be fluent in AI on both the technical and strategic side."
+          subtitle: "I build AI tools and products. I founded iPREP, an AI career-coaching platform, and I ship side projects: an LLM-powered research digest, a mobile app, an AI due-diligence scorer. I studied Business + AI at ESADE, now do corporate finance with tech management at ESSCA, and I'm on a gap year in investor relations at Sowefund. Next: venture capital, fluent in AI on both the technical and the strategic side."
+          buttons:
+            - name: Projects
+              url: projects/
+            - name: About
+              url: about/
+            - name: Coursework
+              url: coursework/
+            - name: Writing
+              url: https://substack.com/@camillelebihan
           # Add a square photo as static/picture.jpeg, then uncomment the three lines below.
           # imageUrl: picture.jpeg
           # imageWidth: 160
           # imageHeight: 160
-          buttons:
-            - name: Projects
-              url: projects/
-            - name: Coursework
-              url: coursework/
-            - name: About
-              url: about/
-            - name: Writing
-              url: https://substack.com/@camillelebihan
 
     socialIcons:
         # Add your CV as static/cv.pdf, then uncomment:
@@ -74,10 +74,10 @@ params:
         # Add the address you want public, then uncomment:
         # - name: Email
         #   url: mailto:you@example.com
-        - name: LinkedIn
-          url: https://www.linkedin.com/in/camille-le-bihan/
         - name: GitHub
           url: https://github.com/camillelebihan
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/camille-le-bihan/
         - name: Substack
           url: https://substack.com/@camillelebihan
 

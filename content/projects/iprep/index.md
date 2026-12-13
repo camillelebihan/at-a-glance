@@ -1,26 +1,28 @@
 ---
 title: "iPREP"
 weight: 1
-tags: ["startup","AI","career coaching"]
+tags: ["AI","startup","edtech","career coaching"]
 author: "Camille Le Bihan"
-description: "iPREP is an AI-powered career coaching platform. I founded it and lead it as CEO."
-summary: "An AI-powered career coaching platform. I co-founded it and now lead it as CEO."
-editPost:
-    URL: "https://github.com/camillelebihan"   # TODO: replace with the iPREP site
-    Text: "iPREP"
+description: "iPREP is an AI-powered career coaching platform for business-school students. I founded it."
+summary: "An AI-powered career coaching platform for business-school students. Beta with ~200 students at UMass Lowell; Sutherland Innovative Technology Award."
 ---
 
 ---
 
 ##### Overview
 
-iPREP is an AI-powered career coaching platform. I co-founded it and now run it on my own as founder and CEO.
+iPREP is an AI-powered career coaching platform: a "Duolingo for careers" for business-school students preparing for internships and first jobs, with a focus on finance and data.
 
-<!-- TODO: what iPREP does for a user, who it's for, current stage/traction. -->
+---
+
+##### Milestones
+
++ Beta with about 200 students at UMass Lowell; the main feedback was on UX, which drove a full rebuild
++ Sutherland Innovative Technology Award, UMass Lowell (May 2025)
++ Incubated at Incub'ESSCA
 
 ---
 
 ##### My role
 
-+ Founder & CEO
-<!-- TODO: product, fundraising, partnerships… -->
++ Founder: product, the architectural rebuild, partnerships
