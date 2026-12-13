@@ -1,4 +1,4 @@
 ---
 title: "Projects"
-description: "things I've built or am building"
+description: "Things I've founded, built, or am building."
 ---

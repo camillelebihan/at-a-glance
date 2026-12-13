@@ -52,10 +52,16 @@ params:
     profileMode:
           enabled: true
           title: Camille Le Bihan
-          kicker: "whoami"
           subtitle: "I build AI tools and products. I founded iPREP, an AI career-coaching platform, and I ship side projects: an LLM-powered research digest, a mobile app, an AI due-diligence scorer. I studied Business + AI at ESADE, now do corporate finance with tech management at ESSCA, and I'm on a gap year in investor relations at Sowefund. Next: venture capital, fluent in AI on both the technical and the strategic side."
-          stack: ["Python", "SQL", "Docker", "React Native", "Expo", "LLM APIs", "GitHub Actions"]
-          background: "Background in finance: ESSCA, Rotterdam School of Management, BNP Paribas Global Markets."
+          buttons:
+            - name: Projects
+              url: projects/
+            - name: About
+              url: about/
+            - name: Coursework
+              url: coursework/
+            - name: Writing
+              url: https://substack.com/@camillelebihan
           # Add a square photo as static/picture.jpeg, then uncomment the three lines below.
           # imageUrl: picture.jpeg
           # imageWidth: 160
@@ -81,7 +87,9 @@ params:
         hiddenInList: false
         hiddenInSingle: true
     label:
-      text: camille le bihan
+      text: Camille Le Bihan
+      icon: favicon.ico
+      iconHeight: 18
 
 markup:
     goldmark:
@@ -89,7 +97,7 @@ markup:
             unsafe: true
     highlight:
         guessSyntax: true
-        style: github
+        style: autumn
     tableOfContents:
         endLevel: 2
         ordered: false
