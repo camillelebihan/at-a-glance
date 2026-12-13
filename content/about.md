@@ -5,7 +5,7 @@ hideAuthor: true
 showToc: false
 ---
 
-I'm Camille. I build AI tools and products, and I'm working toward being fluent in AI on both the technical and the strategic side. Born in New York, based in Paris, bilingual in French and English. I've lived and studied in New York, Boston, London, Barcelona, and Rotterdam.
+I'm Camille. I build AI tools and products, and I'm currently writing a paper on the future of open innovation with AI. Born in New York, based in Paris, bilingual in French and English. I've lived and studied in New York, Boston, London, Barcelona, and Rotterdam.
 
 ---
 
@@ -18,6 +18,7 @@ Python, SQL (basics), Docker, React Native / Expo, LLM APIs, Git and GitHub Acti
 ##### Building
 
 + **iPREP**: founder. AI career-coaching platform for business-school students.
++ **Research**: a paper on the future of open innovation with AI (in progress).
 + **Side projects**: an LLM-powered arXiv digest bot, an AI due-diligence scorer, a Strava overlay tool, a fridge app. See [Projects](../projects/).
 
 ---
