@@ -52,7 +52,7 @@ params:
     profileMode:
           enabled: true
           title: Camille Le Bihan
-          subtitle: "I build AI tools and products. I founded iPREP, an AI career-coaching platform, and I ship side projects: an LLM-powered research digest, a mobile app, an AI due-diligence scorer. I studied Business + AI at ESADE, now do corporate finance with tech management at ESSCA, and I'm on a gap year in investor relations at Sowefund. Next: venture capital, fluent in AI on both the technical and the strategic side."
+          subtitle: "I build AI tools and products. I founded iPREP, an AI career-coaching platform, and I ship side projects: an LLM-powered research digest, a mobile app, an AI due-diligence scorer. I studied Business + AI at ESADE and I'm now doing an MSc in Finance and Investments (ESSCA x RSM). I've worked in venture capital and I'm looking to work more closely in tech, fluent in AI on both the technical and the strategic side."
           buttons:
             - name: Projects
               url: projects/
